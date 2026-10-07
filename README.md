@@ -35,3 +35,10 @@ vercel --prod
 ---
 
 *Utkarsh Raj · Acceler / Interview Kickstart B2B*
+
+## Site structure (Oct 2026)
+
+Single-page app: `index.html` plus `assets/` (`site.css`, `atlas.js`, `fx.js`, `fonts/`, `img/`).
+The three big tabs (Pre-Sales, Post-Sales, Knowledge Hub) live in `<template>` blocks and are built the first time they are opened.
+`assets/site.css` is the minified bundle of `src/fonts.css` + `src/atlas.css` + `src/polish.css`. Edit the sources, then rebuild the bundle.
+Motion effects are off by default and opt-in through the Motion button in the header.
